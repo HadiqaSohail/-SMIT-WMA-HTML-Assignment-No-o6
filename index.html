@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review Form</title>
+</head>
+<body>
+<form method="post">
+    <!--Account Details-->
+    <fieldset>
+    <legend>Account Details</legend>
+    <label for="UserName">
+    UserName:
+    <input type="text" name="UserName" id="UserName" placeholder="Enter your name">
+    </label><br><br>
+   <label for="Email">
+    Email Address:
+    <input type="Email" name="Email" id="Email" placeholder="Enter your email">
+    </label><br><br>
+    <label for="Password">
+    Password:
+    <input type="password" name="password" id="Password" placeholder="Enter your password">
+    </label><br><br>
+    </fieldset>
+    <br>
+    <!--Personal Details-->
+    <fieldset>   
+    <legend>Personal Details</legend>
+    <label for="FirstName">
+        First Name:
+    <input type="text" name="FirstName" id="FirstName" placeholder="Enter first name">
+    </label><br><br>
+   <label for="LastName">
+    Last Name:
+    <input type="text" name="LastName" id="LastName" placeholder="Enter last name">
+    </label><br><br>
+    <label for="">
+    Gender:<br>
+    <input type="radio" name="Gender" value="Male">Male<br>
+    <input type="radio" name="Gender" value="Female">Female<br>
+    </label><br>
+    <label for="dob">
+    Date of Birth:<br>
+    <input type="date" name="dob" id="dob">
+    </label><br><br>
+    </fieldset>
+    <br>
+    <!--Review Section-->
+    <fieldset>
+    <legend>Review Section</legend>
+    <label for="Rating">
+    Rating:<br>
+    <select name="rating" id="Rating">
+    <option value="">Select Rating</option>
+    <option value="Excellent">Excellent</option>
+    <option value="Good">Good</option>
+    <option value="Average">Average</option>
+    <option value="Poor">Poor</option>
+    </select><br><br>
+    <label for="Comments">
+   Comments /Feedback:<br>
+   <textarea name="Comments" id="Comments" rows="10" cols="40"></textarea>
+   </label><br><br>
+   <input type="Submit" value="Submit">
+  
+<h4>Reference</h4>
+<p>
+    This form is created by taking reference from:
+    <a href="https://www.w3schools.com/html/html_forms.asp" target="_blank"> W3Schools HTML Forms</a>
+</p>
+
+</body>
+</html>
